@@ -1,8 +1,10 @@
 # Hussein Zaher
 
-### Senior Backend Engineer | Node.js · NestJS · TypeScript | SaaS & AI Integrations
+### Senior Software Engineer | Laravel Certified | Backend & Full-Stack Development
 
-I build **reliable backend systems** that turn complex business requirements into scalable APIs, integrations, and production-ready workflows. My work spans enterprise platforms, e-commerce, SaaS, and practical AI applications.
+**PHP · Laravel · Node.js · NestJS · TypeScript · .NET · React | System Design & AI-powered SaaS**
+
+With 7+ years of software engineering experience, I build **reliable backend systems and full-stack applications** that turn complex business requirements into scalable APIs, integrations, and production-ready workflows. My work spans enterprise platforms, e-commerce, SaaS, and practical AI applications.
 
 I enjoy **system design, database performance, asynchronous processing, authentication, testing, and production reliability**. I collaborate across engineering and product teams to ship software that solves real operational problems.
 
@@ -10,11 +12,12 @@ I enjoy **system design, database performance, asynchronous processing, authenti
 
 | Focus | Technologies & practices |
 | --- | --- |
-| **Backend & APIs** | Node.js, NestJS, TypeScript, REST APIs, webhooks, authentication, and system design |
-| **Data & reliability** | PostgreSQL, Redis, queues, caching, concurrency, and observability |
+| **Backend & APIs** | PHP, Laravel, Node.js, NestJS, TypeScript, .NET, REST APIs, webhooks, authentication, and system design |
+| **Frontend** | React, Next.js, Tailwind CSS |
+| **Data & reliability** | PostgreSQL, MySQL, Redis, queues, caching, concurrency, and observability |
 | **AI integrations** | LLM providers, AI agents, workflow automation, and human-in-the-loop systems |
-| **Infrastructure & quality** | Docker, Linux, CI/CD, automated testing, performance profiling, and cloud deployments |
-| **Broader experience** | .NET, React, PHP, Laravel, and cross-functional product delivery |
+| **Infrastructure & quality** | Docker, Linux, Nginx, CI/CD, Pest, PHPUnit, automated testing, performance profiling, and cloud deployments |
+| **Software architecture** | Multi-tenant SaaS, event-driven workflows, real-time systems, identity and access management, and cross-functional product delivery |
 
 ## Selected projects
 
@@ -40,6 +43,15 @@ A Laravel/Pest testing toolkit for isolated test groups, per-module coverage, pa
 ## Beyond engineering
 
 I hold a **Bachelor of Laws** and am **currently studying Data Science** at Cairo University. My academic interests also inspire an exploration of **LegalTech**, including **Al Mohamy Al Zaky | المحامي الذكي**—an early interactive prototype for law-office workflows.
+
+## Certifications & professional development
+
+- **Laravel Certified**
+- **Laravel — 90th percentile**, TestGorilla (March 2025)
+- **Back-end (.NET Core) Diploma**, IT Route Training & Certification (January 2026)
+- **Advanced Test-Driven Development**, Areeb Technology (November 2023)
+- **Certified Web Professional – Web Developer (CWP)**, ITShare (January 2018)
+- **Areeb Technology Competition 2025 – Certificate of Achievement** (August 2025)
 
 ## Education & training
 
